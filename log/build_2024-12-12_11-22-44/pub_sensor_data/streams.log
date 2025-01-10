@@ -1,0 +1,24 @@
+[0.698s] Invoking command in '/home/jerin/sensor_ws/src/pub_sensor_data': PYTHONPATH=/home/jerin/sensor_ws/build/pub_sensor_data/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/pub_sensor_data build --build-base /home/jerin/sensor_ws/build/pub_sensor_data/build install --record /home/jerin/sensor_ws/build/pub_sensor_data/install.log --single-version-externally-managed install_data
+[0.951s] running egg_info
+[0.952s] writing ../../build/pub_sensor_data/pub_sensor_data.egg-info/PKG-INFO
+[0.952s] writing dependency_links to ../../build/pub_sensor_data/pub_sensor_data.egg-info/dependency_links.txt
+[0.953s] writing entry points to ../../build/pub_sensor_data/pub_sensor_data.egg-info/entry_points.txt
+[0.953s] writing requirements to ../../build/pub_sensor_data/pub_sensor_data.egg-info/requires.txt
+[0.953s] writing top-level names to ../../build/pub_sensor_data/pub_sensor_data.egg-info/top_level.txt
+[0.956s] reading manifest file '../../build/pub_sensor_data/pub_sensor_data.egg-info/SOURCES.txt'
+[0.957s] writing manifest file '../../build/pub_sensor_data/pub_sensor_data.egg-info/SOURCES.txt'
+[0.957s] running build
+[0.958s] running build_py
+[0.958s] copying pub_sensor_data/sensor.py -> /home/jerin/sensor_ws/build/pub_sensor_data/build/lib/pub_sensor_data
+[0.960s] running install
+[0.960s] running install_lib
+[0.961s] copying /home/jerin/sensor_ws/build/pub_sensor_data/build/lib/pub_sensor_data/sensor.py -> /home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages/pub_sensor_data
+[0.963s] byte-compiling /home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages/pub_sensor_data/sensor.py to sensor.cpython-310.pyc
+[0.964s] running install_data
+[0.964s] running install_egg_info
+[0.966s] removing '/home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages/pub_sensor_data-0.0.0-py3.10.egg-info' (and everything under it)
+[0.967s] Copying ../../build/pub_sensor_data/pub_sensor_data.egg-info to /home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages/pub_sensor_data-0.0.0-py3.10.egg-info
+[0.968s] running install_scripts
+[0.991s] Installing sensor_node script to /home/jerin/sensor_ws/install/pub_sensor_data/lib/pub_sensor_data
+[0.992s] writing list of installed files to '/home/jerin/sensor_ws/build/pub_sensor_data/install.log'
+[1.018s] Invoked command in '/home/jerin/sensor_ws/src/pub_sensor_data' returned '0': PYTHONPATH=/home/jerin/sensor_ws/build/pub_sensor_data/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/pub_sensor_data build --build-base /home/jerin/sensor_ws/build/pub_sensor_data/build install --record /home/jerin/sensor_ws/build/pub_sensor_data/install.log --single-version-externally-managed install_data

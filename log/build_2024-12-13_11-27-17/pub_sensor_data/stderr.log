@@ -1,0 +1,5 @@
+  File "/home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages/pub_sensor_data/sensor.py", line 28
+    print(Gyro1))
+                ^
+SyntaxError: unmatched ')'
+

@@ -1,0 +1,80 @@
+[0.671s] Invoking command in '/home/jerin/sensor_ws/src/pub_sensor_data': PYTHONPATH=/home/jerin/sensor_ws/build/pub_sensor_data/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/pub_sensor_data build --build-base /home/jerin/sensor_ws/build/pub_sensor_data/build install --record /home/jerin/sensor_ws/build/pub_sensor_data/install.log --single-version-externally-managed install_data
+[0.922s] running egg_info
+[0.923s] writing ../../build/pub_sensor_data/pub_sensor_data.egg-info/PKG-INFO
+[0.923s] writing dependency_links to ../../build/pub_sensor_data/pub_sensor_data.egg-info/dependency_links.txt
+[0.923s] writing entry points to ../../build/pub_sensor_data/pub_sensor_data.egg-info/entry_points.txt
+[0.923s] writing requirements to ../../build/pub_sensor_data/pub_sensor_data.egg-info/requires.txt
+[0.923s] writing top-level names to ../../build/pub_sensor_data/pub_sensor_data.egg-info/top_level.txt
+[0.926s] reading manifest file '../../build/pub_sensor_data/pub_sensor_data.egg-info/SOURCES.txt'
+[0.927s] writing manifest file '../../build/pub_sensor_data/pub_sensor_data.egg-info/SOURCES.txt'
+[0.927s] running build
+[0.927s] running build_py
+[0.928s] copying pub_sensor_data/sensor.py -> /home/jerin/sensor_ws/build/pub_sensor_data/build/lib/pub_sensor_data
+[0.928s] copying pub_sensor_data/nos.py -> /home/jerin/sensor_ws/build/pub_sensor_data/build/lib/pub_sensor_data
+[0.928s] copying pub_sensor_data/debug.py -> /home/jerin/sensor_ws/build/pub_sensor_data/build/lib/pub_sensor_data
+[0.928s] copying pub_sensor_data/__init__.py -> /home/jerin/sensor_ws/build/pub_sensor_data/build/lib/pub_sensor_data
+[0.928s] copying pub_sensor_data/ver10modb/writeVER10MODB.py -> /home/jerin/sensor_ws/build/pub_sensor_data/build/lib/pub_sensor_data/ver10modb
+[0.928s] copying pub_sensor_data/ver10modb/readVER10MODB.py -> /home/jerin/sensor_ws/build/pub_sensor_data/build/lib/pub_sensor_data/ver10modb
+[0.928s] copying pub_sensor_data/ver10modb/__init__.py -> /home/jerin/sensor_ws/build/pub_sensor_data/build/lib/pub_sensor_data/ver10modb
+[0.928s] copying pub_sensor_data/sindt485/readSINDT485.py -> /home/jerin/sensor_ws/build/pub_sensor_data/build/lib/pub_sensor_data/sindt485
+[0.929s] copying pub_sensor_data/sindt485/writeSINDT485.py -> /home/jerin/sensor_ws/build/pub_sensor_data/build/lib/pub_sensor_data/sindt485
+[0.929s] copying pub_sensor_data/sindt485/readSINDT485Fn.py -> /home/jerin/sensor_ws/build/pub_sensor_data/build/lib/pub_sensor_data/sindt485
+[0.929s] copying pub_sensor_data/sindt485/__init__.py -> /home/jerin/sensor_ws/build/pub_sensor_data/build/lib/pub_sensor_data/sindt485
+[0.929s] copying pub_sensor_data/iots300nois/readIOTS300NOIS.py -> /home/jerin/sensor_ws/build/pub_sensor_data/build/lib/pub_sensor_data/iots300nois
+[0.929s] copying pub_sensor_data/iots300nois/__init__.py -> /home/jerin/sensor_ws/build/pub_sensor_data/build/lib/pub_sensor_data/iots300nois
+[0.929s] copying pub_sensor_data/nextpm/readNextPM.py -> /home/jerin/sensor_ws/build/pub_sensor_data/build/lib/pub_sensor_data/nextpm
+[0.930s] copying pub_sensor_data/nextpm/readNextPMFn.py -> /home/jerin/sensor_ws/build/pub_sensor_data/build/lib/pub_sensor_data/nextpm
+[0.930s] copying pub_sensor_data/nextpm/writeNextPM.py -> /home/jerin/sensor_ws/build/pub_sensor_data/build/lib/pub_sensor_data/nextpm
+[0.930s] copying pub_sensor_data/nextpm/__init__.py -> /home/jerin/sensor_ws/build/pub_sensor_data/build/lib/pub_sensor_data/nextpm
+[0.930s] copying pub_sensor_data/iots300aq/__init__.py -> /home/jerin/sensor_ws/build/pub_sensor_data/build/lib/pub_sensor_data/iots300aq
+[0.930s] copying pub_sensor_data/iots300aq/readIOTS300AQ.py -> /home/jerin/sensor_ws/build/pub_sensor_data/build/lib/pub_sensor_data/iots300aq
+[0.931s] running install
+[0.931s] running install_lib
+[0.932s] copying /home/jerin/sensor_ws/build/pub_sensor_data/build/lib/pub_sensor_data/sensor.py -> /home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages/pub_sensor_data
+[0.932s] copying /home/jerin/sensor_ws/build/pub_sensor_data/build/lib/pub_sensor_data/ver10modb/writeVER10MODB.py -> /home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages/pub_sensor_data/ver10modb
+[0.932s] copying /home/jerin/sensor_ws/build/pub_sensor_data/build/lib/pub_sensor_data/ver10modb/readVER10MODB.py -> /home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages/pub_sensor_data/ver10modb
+[0.932s] copying /home/jerin/sensor_ws/build/pub_sensor_data/build/lib/pub_sensor_data/ver10modb/__init__.py -> /home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages/pub_sensor_data/ver10modb
+[0.932s] copying /home/jerin/sensor_ws/build/pub_sensor_data/build/lib/pub_sensor_data/nos.py -> /home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages/pub_sensor_data
+[0.933s] copying /home/jerin/sensor_ws/build/pub_sensor_data/build/lib/pub_sensor_data/debug.py -> /home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages/pub_sensor_data
+[0.933s] copying /home/jerin/sensor_ws/build/pub_sensor_data/build/lib/pub_sensor_data/sindt485/readSINDT485.py -> /home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages/pub_sensor_data/sindt485
+[0.933s] copying /home/jerin/sensor_ws/build/pub_sensor_data/build/lib/pub_sensor_data/sindt485/writeSINDT485.py -> /home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages/pub_sensor_data/sindt485
+[0.933s] copying /home/jerin/sensor_ws/build/pub_sensor_data/build/lib/pub_sensor_data/sindt485/readSINDT485Fn.py -> /home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages/pub_sensor_data/sindt485
+[0.933s] copying /home/jerin/sensor_ws/build/pub_sensor_data/build/lib/pub_sensor_data/sindt485/__init__.py -> /home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages/pub_sensor_data/sindt485
+[0.933s] copying /home/jerin/sensor_ws/build/pub_sensor_data/build/lib/pub_sensor_data/iots300nois/readIOTS300NOIS.py -> /home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages/pub_sensor_data/iots300nois
+[0.933s] copying /home/jerin/sensor_ws/build/pub_sensor_data/build/lib/pub_sensor_data/iots300nois/__init__.py -> /home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages/pub_sensor_data/iots300nois
+[0.933s] copying /home/jerin/sensor_ws/build/pub_sensor_data/build/lib/pub_sensor_data/nextpm/readNextPM.py -> /home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages/pub_sensor_data/nextpm
+[0.934s] copying /home/jerin/sensor_ws/build/pub_sensor_data/build/lib/pub_sensor_data/nextpm/readNextPMFn.py -> /home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages/pub_sensor_data/nextpm
+[0.934s] copying /home/jerin/sensor_ws/build/pub_sensor_data/build/lib/pub_sensor_data/nextpm/writeNextPM.py -> /home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages/pub_sensor_data/nextpm
+[0.934s] copying /home/jerin/sensor_ws/build/pub_sensor_data/build/lib/pub_sensor_data/nextpm/__init__.py -> /home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages/pub_sensor_data/nextpm
+[0.934s] copying /home/jerin/sensor_ws/build/pub_sensor_data/build/lib/pub_sensor_data/__init__.py -> /home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages/pub_sensor_data
+[0.934s] copying /home/jerin/sensor_ws/build/pub_sensor_data/build/lib/pub_sensor_data/iots300aq/__init__.py -> /home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages/pub_sensor_data/iots300aq
+[0.934s] copying /home/jerin/sensor_ws/build/pub_sensor_data/build/lib/pub_sensor_data/iots300aq/readIOTS300AQ.py -> /home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages/pub_sensor_data/iots300aq
+[0.935s] byte-compiling /home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages/pub_sensor_data/sensor.py to sensor.cpython-310.pyc
+[0.935s] byte-compiling /home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages/pub_sensor_data/ver10modb/writeVER10MODB.py to writeVER10MODB.cpython-310.pyc
+[0.936s] byte-compiling /home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages/pub_sensor_data/ver10modb/readVER10MODB.py to readVER10MODB.cpython-310.pyc
+[0.936s] byte-compiling /home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages/pub_sensor_data/ver10modb/__init__.py to __init__.cpython-310.pyc
+[0.936s] byte-compiling /home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages/pub_sensor_data/nos.py to nos.cpython-310.pyc
+[0.937s] byte-compiling /home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages/pub_sensor_data/debug.py to debug.cpython-310.pyc
+[0.937s] byte-compiling /home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages/pub_sensor_data/sindt485/readSINDT485.py to readSINDT485.cpython-310.pyc
+[0.938s] byte-compiling /home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages/pub_sensor_data/sindt485/writeSINDT485.py to writeSINDT485.cpython-310.pyc
+[0.938s] byte-compiling /home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages/pub_sensor_data/sindt485/readSINDT485Fn.py to readSINDT485Fn.cpython-310.pyc
+[0.939s] byte-compiling /home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages/pub_sensor_data/sindt485/__init__.py to __init__.cpython-310.pyc
+[0.939s] byte-compiling /home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages/pub_sensor_data/iots300nois/readIOTS300NOIS.py to readIOTS300NOIS.cpython-310.pyc
+[0.939s] byte-compiling /home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages/pub_sensor_data/iots300nois/__init__.py to __init__.cpython-310.pyc
+[0.940s] byte-compiling /home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages/pub_sensor_data/nextpm/readNextPM.py to readNextPM.cpython-310.pyc
+[0.940s] byte-compiling /home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages/pub_sensor_data/nextpm/readNextPMFn.py to readNextPMFn.cpython-310.pyc
+[0.940s] byte-compiling /home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages/pub_sensor_data/nextpm/writeNextPM.py to writeNextPM.cpython-310.pyc
+[0.941s] byte-compiling /home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages/pub_sensor_data/nextpm/__init__.py to __init__.cpython-310.pyc
+[0.941s] byte-compiling /home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages/pub_sensor_data/__init__.py to __init__.cpython-310.pyc
+[0.941s] byte-compiling /home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages/pub_sensor_data/iots300aq/__init__.py to __init__.cpython-310.pyc
+[0.941s] byte-compiling /home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages/pub_sensor_data/iots300aq/readIOTS300AQ.py to readIOTS300AQ.cpython-310.pyc
+[0.942s] running install_data
+[0.942s] copying resource/pub_sensor_data -> /home/jerin/sensor_ws/install/pub_sensor_data/share/ament_index/resource_index/packages
+[0.942s] copying package.xml -> /home/jerin/sensor_ws/install/pub_sensor_data/share/pub_sensor_data
+[0.942s] running install_egg_info
+[0.944s] removing '/home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages/pub_sensor_data-0.0.0-py3.10.egg-info' (and everything under it)
+[0.944s] Copying ../../build/pub_sensor_data/pub_sensor_data.egg-info to /home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages/pub_sensor_data-0.0.0-py3.10.egg-info
+[0.945s] running install_scripts
+[0.968s] Installing sensor_node script to /home/jerin/sensor_ws/install/pub_sensor_data/lib/pub_sensor_data
+[0.969s] writing list of installed files to '/home/jerin/sensor_ws/build/pub_sensor_data/install.log'
+[0.995s] Invoked command in '/home/jerin/sensor_ws/src/pub_sensor_data' returned '0': PYTHONPATH=/home/jerin/sensor_ws/build/pub_sensor_data/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jerin/sensor_ws/install/pub_sensor_data/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/pub_sensor_data build --build-base /home/jerin/sensor_ws/build/pub_sensor_data/build install --record /home/jerin/sensor_ws/build/pub_sensor_data/install.log --single-version-externally-managed install_data
